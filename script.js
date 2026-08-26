@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- HERO TYPEWRITER ---------- */
   const twText = document.getElementById('twText');
   if (twText) {
-    const words = ['Techos y Azoteas', 'Tinacos y Cisternas', 'Losas y Terrazas', 'Muros y Fachadas', 'Grietas y Filtraciones'];
+    const words = ['Techos y Azoteas', 'Juntas y Uniones', 'Losas y Terrazas', 'Muros y Fachadas', 'Grietas y Filtraciones'];
     let wi = 0, ci = 0, deleting = false;
     const tick = () => {
       const word = words[wi];
