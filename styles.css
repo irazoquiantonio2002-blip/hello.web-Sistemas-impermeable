@@ -60,6 +60,7 @@ section{position:relative;}
 .d4.in-view{transition-delay:.35s;}
 .d5.in-view{transition-delay:.45s;}
 .d6.in-view{transition-delay:.55s;}
+.d7.in-view{transition-delay:.65s;}
 
 /* ---------- eyebrow / headings ---------- */
 .eyebrow{
